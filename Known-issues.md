@@ -5,4 +5,3 @@ The bugs listed below apply to the live source. If you installed from the releas
 - Arduino does not handle running out of space on SD card or RAM.
 - SWAP folder must be cleared before each run.
 - SD card access is kind of slow
-- There is no version check to verify that the bootloader and the PBBIOS installed are compatible with each other.
