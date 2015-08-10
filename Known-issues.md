@@ -3,6 +3,5 @@ The bugs listed below apply to the live source. If you installed from the releas
 
 ### Known bugs
 - Arduino does not handle running out of space on SD card or RAM.
-- SWAP folder must be cleared before each run.
 - SD card access is kind of slow.
 - Using a variable name twice from different script files will crash the program.
