@@ -3,5 +3,3 @@ Most Arduinos have very limited RAM. To overcome this, we developed a system tha
 The BIOS of Octoduino is programmed in ParseBasic. In it's most basic form, all variables are stored as strings. Because of this, the contents of any variable can easily be written to and retrieved from a simple text file.
 
 Although we do not recommend playing with the files yourself, ParseBasic creates and modifies SWAP files for you whenever you use the `NEW`, `SET`, or `DELETE` opcodes.
-
-As of the latest source, there is a bug where all files in the swap folder must be deleted manually in between runs. This is due to a limitation in the Arduino SDFAT library.
