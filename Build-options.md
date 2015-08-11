@@ -1,4 +1,4 @@
-When you build Octoduino, you have several options as to what features you would like to include. If you are using PlatformIO, use the **build_flags** option when building like this `-D IO_LOG_SD`.
+When you build Octoduino, you have several options as to what features you would like to include. This is very useful if you have a low-memory device such as an UNO. If you are using PlatformIO, use the **build_flags** option when building like this `-D IO_LOG_SD`.
 
 # Core
 #### CORE_STACK
