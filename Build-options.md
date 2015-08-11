@@ -2,3 +2,12 @@ When you build Octoduino, you have several options as to what features you would
 
 ### IO_LOG_SD
 Adds SD logging to the output stream.
+
+### IO_LOG_LCD
+Allows a Hitachi HD44780 or compatible LCD display to be hooked up for output.
+
+Notes:
+- There is a bug where if an LCD update takes place during an SD read, hardware failure occurs.
+
+### IO_LOG_SERIAL
+This is turned on by default and cannot be turned off.
