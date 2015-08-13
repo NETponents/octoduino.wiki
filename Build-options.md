@@ -10,10 +10,10 @@ Allows a call stack to be used for easier debugging. Note that this may use a lo
 Allows a Hitachi HD44780 or compatible LCD display to be hooked up for output.
 
 Notes:
-- There is a bug where if an LCD update takes place during an SD read, hardware failure occurs.
+- There is a bug where the LCD code and SWAP use the same pin, which can lead to hardware failures.
 
 #### IO_LOG_SERIAL
-This is turned on by default and cannot be turned off.
+By default, Octoduino will always output serial data. If this option is enabled, it will wait for a computer with a serial console to connect before booting up.
 
 #### IO_LOG_SD
 Adds SD logging to the output stream.
