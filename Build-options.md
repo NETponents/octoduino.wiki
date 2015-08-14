@@ -4,7 +4,15 @@ When you build Octoduino, you have several options as to what features you would
 #### CORE_STACK
 Allows a call stack to be used for easier debugging. Note that this may use a lot of memory when opening a new PB file.
 
-#IO
+# SWAP
+## CONST
+#### SWAP_CONST_BOOL
+Enables bool constants, which can speed up program execution and lower SWAP usage at the cost of more program memory.
+
+#### SWAP_CONST_NUM
+Enables int constants (0-9), which can speed up program execution and lower SWAP usage at the cost of more program memory.
+
+# IO
 ## Logging
 #### IO_LOG_LCD
 Allows a Hitachi HD44780 or compatible LCD display to be hooked up for output.
