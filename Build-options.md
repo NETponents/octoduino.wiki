@@ -5,6 +5,9 @@ When you build Octoduino, you have several options as to what features you would
 Allows a call stack to be used for easier debugging. Note that this may use a lot of memory when opening a new PB file.
 
 # Crash
+#### CRASH_REBOOT
+Will automatically reboot device when an error occurs. Not recommended for untested code/hardware configurations.
+
 ## MSG
 #### CRASH_MSG_DETAIL
 When an error occurs, the system will show a detailed error message through the serial output channel. Note that this uses a considerable amount of program memory, and should not be used in a production environment.
