@@ -2,6 +2,16 @@ Should something go wrong during the execution of your program, an error code wi
 
 By default, when an error is encountered, the system will display an error message and then halt. If you build Octoduino with the build option *CRASH_REBOOT*, the system will restart upon a crash (may cause an infinite crash loop if error lies in program code).
 
+If you follow the steps below and are still hitting errors, visit us on our Gitter channel and we will be glad to help you out (link is in `~/README.md`
+
+# Ex000
+###### Program has been terminated by the script file.
+Causes:
+- PB script called `END;`.
+
+Possible fixes:
+- This is not an error code. If this is not the behavior you want, remove any calls to `END;` within your program.
+
 # Ex001
 ###### Error initializing Serial output channel.
 Causes:
@@ -55,7 +65,106 @@ Possible fixes:
 - Make sure that your shield is fully inserted.
 - Make sure that any non-shield device is using pins 4 and 10.
 
+# Ex006
+###### PB runner could not open file.
+Causes:
+- *.pba* file has been moved or does not exists on device.
 
+Possible fixes:
+- Verify all pathnames in your program code.
 
+# Ex007
+###### Unrecognized command.
+Causes:
+- Incorrectly typed opcode in *.pba* file.
+- Missing ';' or newline in source file.
 
+Possible fixes:
+- Verify program opcodes.
 
+# Ex008
+###### Error writing to file on SD card.
+Causes:
+- SD card is not fully inserted.
+- SD card is corrupted.
+- Another device or IO channel is using the required SS/data pins.
+- Your shield does not use pin 4 for data.
+- Your shield is incorrectly seated.
+
+Possible fixes:
+- Format the SD card to FAT16 or FAT32.
+- Use a different SD card.
+- Make sure the card is not marked as read-only.
+- Verify that your shield uses pins 4/10. If not, use the GUI builder to change it.
+- Make sure that your shield is fully inserted.
+- Make sure that any non-shield device is using pins 4 and 10.
+
+# Ex009
+###### File does not exist on SD card.
+Causes:
+- File paths are incorrect.
+
+Possible fixes:
+- Verify the filepaths in your PB programs.
+
+# Ex010
+###### Error reading from file on SD card.
+Causes:
+- SD card is corrupted.
+- File is corrupted.
+- Filename does not conform to the 8.3 standard.
+- Another process is using the file.
+
+Possible fixes:
+- Use a different SD card.
+- Make sure you are not reading from or system files including SWAP.
+
+# Ex011
+###### Swap folder is not empty.
+Causes:
+- Swap folder is not empty.
+
+Possible fixes:
+- Open the SD card on your computer and delete the `~/swap` folder.
+
+# Ex012
+###### Tried to create a variable that already exists in SWAP.
+Causes:
+- PB code is trying to create a variable that already exists.
+
+Possible fixes:
+- Make sure you are not using system variable names.
+- Change the names of your variables.
+- Use a solid naming convention, like `*APPID*-*VARNAME*`
+
+# Ex013
+###### Error writing new swap variable to SD card.
+Causes:
+- See Ex010
+
+Possible fixes:
+- See Ex010
+
+# Ex014
+###### Swap variable already exists in swap space.
+Causes:
+- See Ex012
+
+Possible fixes:
+- See Ex012
+
+# Ex015
+###### Error opening swapfile on SD card.
+Causes:
+- See Ex010
+
+Possible fixes:
+- See Ex0101
+
+# Ex016
+###### Error deleting swap file on SD card.
+Causes:
+- See Ex010 and Ex012
+
+Possible fixes:
+- See Ex010 and Ex012
