@@ -6,8 +6,11 @@ You will need to download [PlatformIO](http://github.com/platformio/platformio) 
 ### Windows
 Make sure that both PlatformIO and Python are in your system %PATH%. We have included a Visual Studio project file. Simply open the file and build the project.
 
-### Mac OS X + Linux
-You will need to deploy manually using PlatformIO. Navigate to the Octoduino download directory and run `platformio run --target upload --environment %BOARD% --BUILD_FLAGS="-DBUILDPIPE_BNUM=$TRAVIS_BUILD_NUMBER"` replacing **%BOARD%** with the type of Arduino you are deploying to.
+### Mac OS X
+Still working on it...
+
+### Linux
+First make sure you have installed PlatformIO and Python 2.7. Run `~/build.sh` in the root of the project directory. The script will walk you through the build process and give you suggestions for a baseline build. You may need to `chmod` the file first.
 
 If you need help, see the documentation or talk to us on our Gitter channel.
 
