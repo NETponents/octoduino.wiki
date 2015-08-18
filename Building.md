@@ -1,7 +1,7 @@
 ***As of version 0.1.4, the Arduino IDE cannot be used to build Octoduino***. Instead, we have provided multiple build options.
 
 ### All platforms
-You will need to download [PlatformIO](http://github.com/platformio/platformio) for your platform. If you don't already have it, you will need Python to install PlatformIO.
+You will need to download [PlatformIO](http://github.com/platformio/platformio) for your platform. If you don't already have it, you will need Python to install PlatformIO. If you would like to use a minor build (Ex: 4.1.x), then you will need to build it yourself. If you would like to build a major version (x.x.0), we have pre-built `.hex` files you can just burn to your Arduino. (This only applies to versions where the major version is greater than 0).
 
 ### Windows
 Make sure that both PlatformIO and Python are in your system %PATH%. We have included a Visual Studio project file. Simply open the file and build the project.
