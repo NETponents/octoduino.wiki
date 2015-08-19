@@ -168,3 +168,11 @@ Causes:
 
 Possible fixes:
 - See Ex010 and Ex012
+
+# Ex017
+###### Variable is not 8.0 compliant.
+Causes:
+- Variable name is longer than 8 characters.
+
+Possible fixes:
+- Rename all variables so that their names are 8 characters or less (including the `$` symbol).
