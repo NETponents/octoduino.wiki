@@ -1,4 +1,4 @@
-***As of version 0.1.4, the Arduino IDE cannot be used to build Octoduino***. Instead, we have provided multiple build options.
+***As of v0.1.4, we do not recommend building using the Wiring-based Arduino IDE. Although it is possible, you will only be able to compile a baseline build (no options). See below for how to build using options or deploying using a pre-compiled `.hex` file.
 
 ### All platforms
 You will need to download [PlatformIO](http://github.com/platformio/platformio) for your platform. If you don't already have it, you will need Python to install PlatformIO.
