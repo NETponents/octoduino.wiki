@@ -20,6 +20,9 @@ Enables bool constants, which can speed up program execution and lower SWAP usag
 #### SWAP_CONST_NUM
 Enables int constants (0-9), which can speed up program execution and lower SWAP usage at the cost of more program memory.
 
+#### SWAP_CONST_CHAR
+Enables char constants (a-z), which can slow down program execution, but significantly lower SWAP usage and I/O read times.
+
 # IO
 ## Logging
 #### IO_LOG_LCD
