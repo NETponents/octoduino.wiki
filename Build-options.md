@@ -4,6 +4,9 @@ When you build Octoduino, you have several options as to what features you would
 #### CORE_STACK
 Allows a call stack to be used for easier debugging. Note that this may use a lot of memory when opening a new PB file.
 
+#### CORE_STACKSIZE
+Requires a number to be assigned to it. Defaults to 10. Only enlarge if you have a bigger device.
+
 # Crash
 #### CRASH_REBOOT
 Will automatically reboot device when an error occurs. Not recommended for untested code/hardware configurations.
