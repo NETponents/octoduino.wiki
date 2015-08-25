@@ -2,7 +2,7 @@ Should something go wrong during the execution of your program, an error code wi
 
 By default, when an error is encountered, the system will display an error message and then halt. If you build Octoduino with the build option *CRASH_REBOOT*, the system will restart upon a crash (may cause an infinite crash loop if error lies in program code).
 
-If you follow the steps below and are still hitting errors, visit us on our Gitter channel and we will be glad to help you out (link is in `~/README.md`
+If you follow the steps below and are still hitting errors, visit us on our Gitter channel and we will be glad to help you out (link is in `~/README.md`).
 
 # Ex000
 ###### Program has been terminated by the script file.
