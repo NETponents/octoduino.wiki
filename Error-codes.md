@@ -8,6 +8,7 @@ If you follow the steps below and are still hitting errors, visit us on our Gitt
 ###### Program has been terminated by the script file.
 Causes:
 - PB script called `END;`.
+- Reached end of root PB script file.
 
 Possible fixes:
 - This is not an error code. If this is not the behavior you want, remove any calls to `END;` within your program.
