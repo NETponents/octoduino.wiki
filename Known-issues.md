@@ -2,6 +2,7 @@
 The bugs listed below apply to the live source. If you installed from the releases page, you may encounter bugs that are not listed here. If you find a bug that is not listed below, please report it in our issue tracker.
 
 ### Known bugs
-- Arduino does not handle running out of space on SD card or RAM.
+- Arduino does not handle running out of space on SD card.
 - SD card access is kind of slow.
 - Using a variable name twice from different script files will crash the program.
+- `EXTLOAD` has been temporarily disabled.
